@@ -1,0 +1,24 @@
+{
+  "test_date": "2026-11-06",
+  "mode": "rss",
+  "feed": "https://www.theguardian.com/world/rss",
+  "items_sent": 45,
+  "items_classified": 45,
+  "dropped_by_min_words_filter": 0,
+  "verdicts": {
+    "REAL": 37,
+    "FAKE": 8
+  },
+  "p_fake": {
+    "median": 0.13,
+    "min": 0.015,
+    "max": 0.821
+  },
+  "latency_ms": {
+    "median": 1301.3,
+    "max": 1302.3
+  },
+  "true_labels": "none - RSS items are unlabelled, so live accuracy is not computed",
+  "model": "logistic_regression",
+  "note": "Verified run; labelled replay rows (1000) left intact alongside."
+}

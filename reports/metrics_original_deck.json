@@ -1,0 +1,627 @@
+{
+  "vocab_size": 50000,
+  "split_sizes": {
+    "train": 27070,
+    "val": 5595,
+    "test": 5677,
+    "mcintire": 6197
+  },
+  "main": {
+    "naive_bayes": {
+      "best_params": {
+        "smoothing": 0.5
+      },
+      "tuning": [
+        {
+          "params": {
+            "smoothing": 0.1
+          },
+          "val_macro_f1": 0.9397,
+          "fit_seconds": 2.5
+        },
+        {
+          "params": {
+            "smoothing": 0.5
+          },
+          "val_macro_f1": 0.9398,
+          "fit_seconds": 1.6
+        },
+        {
+          "params": {
+            "smoothing": 1.0
+          },
+          "val_macro_f1": 0.9389,
+          "fit_seconds": 1.0
+        }
+      ],
+      "tuning_seconds": 15.3,
+      "isot_test": {
+        "n": 5677,
+        "accuracy": 0.9299,
+        "precision": 0.9091,
+        "recall": 0.9401,
+        "f1": 0.9243,
+        "macro_f1": 0.9295,
+        "confusion_matrix": {
+          "tn": 2848,
+          "fp": 243,
+          "fn": 155,
+          "tp": 2431
+        },
+        "roc_auc": 0.9568
+      },
+      "mcintire_cross_dataset": {
+        "n": 6197,
+        "accuracy": 0.5541,
+        "precision": 0.5345,
+        "recall": 0.8027,
+        "f1": 0.6417,
+        "macro_f1": 0.5258,
+        "confusion_matrix": {
+          "tn": 960,
+          "fp": 2155,
+          "fn": 608,
+          "tp": 2474
+        },
+        "roc_auc": 0.5618
+      },
+      "throughput_docs_per_sec": 4083.1
+    },
+    "logistic_regression": {
+      "best_params": {
+        "regParam": 0.01,
+        "elasticNetParam": 0.0
+      },
+      "tuning": [
+        {
+          "params": {
+            "regParam": 0.001,
+            "elasticNetParam": 0.0
+          },
+          "val_macro_f1": 0.9773,
+          "fit_seconds": 6.3
+        },
+        {
+          "params": {
+            "regParam": 0.01,
+            "elasticNetParam": 0.0
+          },
+          "val_macro_f1": 0.9785,
+          "fit_seconds": 4.4
+        },
+        {
+          "params": {
+            "regParam": 0.1,
+            "elasticNetParam": 0.0
+          },
+          "val_macro_f1": 0.9735,
+          "fit_seconds": 3.0
+        }
+      ],
+      "tuning_seconds": 22.3,
+      "isot_test": {
+        "n": 5677,
+        "accuracy": 0.9734,
+        "precision": 0.9799,
+        "recall": 0.9613,
+        "f1": 0.9705,
+        "macro_f1": 0.9731,
+        "confusion_matrix": {
+          "tn": 3040,
+          "fp": 51,
+          "fn": 100,
+          "tp": 2486
+        },
+        "roc_auc": 0.9944
+      },
+      "mcintire_cross_dataset": {
+        "n": 6197,
+        "accuracy": 0.5803,
+        "precision": 0.5537,
+        "recall": 0.804,
+        "f1": 0.6558,
+        "macro_f1": 0.559,
+        "confusion_matrix": {
+          "tn": 1118,
+          "fp": 1997,
+          "fn": 604,
+          "tp": 2478
+        },
+        "roc_auc": 0.592
+      },
+      "throughput_docs_per_sec": 5911.0
+    },
+    "random_forest": {
+      "best_params": {
+        "numTrees": 100,
+        "maxDepth": 20
+      },
+      "tuning": [
+        {
+          "params": {
+            "numTrees": 100,
+            "maxDepth": 10
+          },
+          "val_macro_f1": 0.9165,
+          "fit_seconds": 71.4
+        },
+        {
+          "params": {
+            "numTrees": 100,
+            "maxDepth": 20
+          },
+          "val_macro_f1": 0.9565,
+          "fit_seconds": 154.0
+        }
+      ],
+      "tuning_seconds": 244.1,
+      "isot_test": {
+        "n": 5677,
+        "accuracy": 0.957,
+        "precision": 0.9791,
+        "recall": 0.9254,
+        "f1": 0.9515,
+        "macro_f1": 0.9565,
+        "confusion_matrix": {
+          "tn": 3040,
+          "fp": 51,
+          "fn": 193,
+          "tp": 2393
+        },
+        "roc_auc": 0.994
+      },
+      "mcintire_cross_dataset": {
+        "n": 6197,
+        "accuracy": 0.5727,
+        "precision": 0.5547,
+        "recall": 0.7135,
+        "f1": 0.6242,
+        "macro_f1": 0.5645,
+        "confusion_matrix": {
+          "tn": 1350,
+          "fp": 1765,
+          "fn": 883,
+          "tp": 2199
+        },
+        "roc_auc": 0.6131
+      },
+      "throughput_docs_per_sec": 2555.0
+    }
+  },
+  "feature_fit_seconds": 12.9,
+  "lr_top_terms": {
+    "fake": [
+      [
+        "video",
+        0.33
+      ],
+      [
+        "via",
+        0.265
+      ],
+      [
+        "nyp",
+        0.261
+      ],
+      [
+        "breaking",
+        0.258
+      ],
+      [
+        "rncincle",
+        0.258
+      ],
+      [
+        "rinos",
+        0.257
+      ],
+      [
+        "bam",
+        0.256
+      ],
+      [
+        "chuckles",
+        0.254
+      ],
+      [
+        "updatesread",
+        0.253
+      ],
+      [
+        "greets",
+        0.249
+      ],
+      [
+        "xmas",
+        0.249
+      ],
+      [
+        "fp",
+        0.245
+      ],
+      [
+        "escapes",
+        0.242
+      ],
+      [
+        "shoebat",
+        0.236
+      ],
+      [
+        "emphasised",
+        0.235
+      ],
+      [
+        "reclaimed",
+        0.23
+      ],
+      [
+        "nauseam",
+        0.229
+      ],
+      [
+        "scumbags",
+        0.229
+      ],
+      [
+        "epitomizes",
+        0.229
+      ],
+      [
+        "hammers",
+        0.228
+      ],
+      [
+        "unreal",
+        0.225
+      ],
+      [
+        "klansmen",
+        0.223
+      ],
+      [
+        "flashback",
+        0.223
+      ],
+      [
+        "wfb",
+        0.222
+      ],
+      [
+        "hysterical",
+        0.218
+      ]
+    ],
+    "real": [
+      [
+        "said",
+        -0.37
+      ],
+      [
+        "humbled",
+        -0.257
+      ],
+      [
+        "revving",
+        -0.251
+      ],
+      [
+        "nino",
+        -0.231
+      ],
+      [
+        "strode",
+        -0.229
+      ],
+      [
+        "luckiest",
+        -0.213
+      ],
+      [
+        "menstruating",
+        -0.21
+      ],
+      [
+        "briton",
+        -0.191
+      ],
+      [
+        "wednesday",
+        -0.19
+      ],
+      [
+        "subsiding",
+        -0.189
+      ],
+      [
+        "burgundy",
+        -0.182
+      ],
+      [
+        "thursday",
+        -0.181
+      ],
+      [
+        "representatives",
+        -0.166
+      ],
+      [
+        "jbh",
+        -0.165
+      ],
+      [
+        "tuesday",
+        -0.165
+      ],
+      [
+        "jpexyr",
+        -0.165
+      ],
+      [
+        "ret",
+        -0.163
+      ],
+      [
+        "trenton",
+        -0.159
+      ],
+      [
+        "effusive",
+        -0.158
+      ],
+      [
+        "channing",
+        -0.155
+      ],
+      [
+        "ecuadorean",
+        -0.153
+      ],
+      [
+        "lbc",
+        -0.153
+      ],
+      [
+        "karina",
+        -0.151
+      ],
+      [
+        "monday",
+        -0.145
+      ],
+      [
+        "forex",
+        -0.145
+      ]
+    ]
+  },
+  "leakage_ablation": {
+    "rule_contains_reuters_tag": {
+      "isot_test": {
+        "n": 5677,
+        "accuracy": 0.9944,
+        "precision": 0.9885,
+        "recall": 0.9992,
+        "f1": 0.9938,
+        "macro_f1": 0.9943,
+        "confusion_matrix": {
+          "tn": 3061,
+          "fp": 30,
+          "fn": 2,
+          "tp": 2584
+        }
+      },
+      "mcintire": {
+        "n": 6197,
+        "accuracy": 0.4986,
+        "precision": 0.498,
+        "recall": 0.9994,
+        "f1": 0.6647,
+        "macro_f1": 0.3356,
+        "confusion_matrix": {
+          "tn": 10,
+          "fp": 3105,
+          "fn": 2,
+          "tp": 3080
+        }
+      }
+    },
+    "lr_on_raw_text_with_artefacts": {
+      "isot_test": {
+        "n": 5677,
+        "accuracy": 0.9833,
+        "precision": 0.986,
+        "recall": 0.9772,
+        "f1": 0.9815,
+        "macro_f1": 0.9831,
+        "confusion_matrix": {
+          "tn": 3055,
+          "fp": 36,
+          "fn": 59,
+          "tp": 2527
+        },
+        "roc_auc": 0.9965
+      },
+      "mcintire": {
+        "n": 6197,
+        "accuracy": 0.5992,
+        "precision": 0.5652,
+        "recall": 0.8407,
+        "f1": 0.676,
+        "macro_f1": 0.5753,
+        "confusion_matrix": {
+          "tn": 1122,
+          "fp": 1993,
+          "fn": 491,
+          "tp": 2591
+        },
+        "roc_auc": 0.6184
+      }
+    },
+    "lr_on_cleaned_text": {
+      "isot_test": {
+        "n": 5677,
+        "accuracy": 0.9734,
+        "precision": 0.9799,
+        "recall": 0.9613,
+        "f1": 0.9705,
+        "macro_f1": 0.9731,
+        "confusion_matrix": {
+          "tn": 3040,
+          "fp": 51,
+          "fn": 100,
+          "tp": 2486
+        },
+        "roc_auc": 0.9944
+      },
+      "mcintire": {
+        "n": 6197,
+        "accuracy": 0.5803,
+        "precision": 0.5537,
+        "recall": 0.804,
+        "f1": 0.6558,
+        "macro_f1": 0.559,
+        "confusion_matrix": {
+          "tn": 1118,
+          "fp": 1997,
+          "fn": 604,
+          "tp": 2478
+        },
+        "roc_auc": 0.592
+      }
+    }
+  },
+  "cross_dataset": {
+    "train_isot__test_isot": {
+      "n": 5677,
+      "accuracy": 0.9734,
+      "precision": 0.9799,
+      "recall": 0.9613,
+      "f1": 0.9705,
+      "macro_f1": 0.9731,
+      "confusion_matrix": {
+        "tn": 3040,
+        "fp": 51,
+        "fn": 100,
+        "tp": 2486
+      },
+      "roc_auc": 0.9944
+    },
+    "train_isot__test_mcintire_holdout": {
+      "n": 1181,
+      "accuracy": 0.5732,
+      "precision": 0.5539,
+      "recall": 0.8007,
+      "f1": 0.6548,
+      "macro_f1": 0.548,
+      "confusion_matrix": {
+        "tn": 199,
+        "fp": 385,
+        "fn": 119,
+        "tp": 478
+      },
+      "roc_auc": 0.5895
+    },
+    "train_mcintire__test_mcintire_holdout": {
+      "n": 1181,
+      "accuracy": 0.9263,
+      "precision": 0.9222,
+      "recall": 0.933,
+      "f1": 0.9276,
+      "macro_f1": 0.9263,
+      "confusion_matrix": {
+        "tn": 537,
+        "fp": 47,
+        "fn": 40,
+        "tp": 557
+      },
+      "roc_auc": 0.9691
+    },
+    "train_mcintire__test_isot": {
+      "n": 5677,
+      "accuracy": 0.6347,
+      "precision": 0.5852,
+      "recall": 0.6802,
+      "f1": 0.6291,
+      "macro_f1": 0.6346,
+      "confusion_matrix": {
+        "tn": 1844,
+        "fp": 1247,
+        "fn": 827,
+        "tp": 1759
+      },
+      "roc_auc": 0.7083
+    },
+    "train_combined__test_isot": {
+      "n": 5677,
+      "accuracy": 0.9662,
+      "precision": 0.9842,
+      "recall": 0.9408,
+      "f1": 0.962,
+      "macro_f1": 0.9658,
+      "confusion_matrix": {
+        "tn": 3052,
+        "fp": 39,
+        "fn": 153,
+        "tp": 2433
+      },
+      "roc_auc": 0.9923
+    },
+    "train_combined__test_mcintire_holdout": {
+      "n": 1181,
+      "accuracy": 0.7925,
+      "precision": 0.7604,
+      "recall": 0.861,
+      "f1": 0.8075,
+      "macro_f1": 0.7913,
+      "confusion_matrix": {
+        "tn": 422,
+        "fp": 162,
+        "fn": 83,
+        "tp": 514
+      },
+      "roc_auc": 0.8642
+    },
+    "mcintire_split": {
+      "train": 5016,
+      "holdout": 1181
+    }
+  },
+  "extra_models": {
+    "Word2Vec + LR": {
+      "description": "Spark MLlib Word2Vec (150-d, trained on ISOT train) mean-pooled + Logistic Regression",
+      "fit_seconds": 143.5,
+      "isot_test": {
+        "n": 5677,
+        "accuracy": 0.9598,
+        "precision": 0.9634,
+        "recall": 0.9478,
+        "f1": 0.9556,
+        "macro_f1": 0.9595,
+        "confusion_matrix": {
+          "tn": 2998,
+          "fp": 93,
+          "fn": 135,
+          "tp": 2451
+        },
+        "roc_auc": 0.9924
+      },
+      "mcintire_cross_dataset": {
+        "n": 6197,
+        "accuracy": 0.6339,
+        "precision": 0.5928,
+        "recall": 0.8426,
+        "f1": 0.696,
+        "macro_f1": 0.6179,
+        "confusion_matrix": {
+          "tn": 1331,
+          "fp": 1784,
+          "fn": 485,
+          "tp": 2597
+        },
+        "roc_auc": 0.7397
+      },
+      "throughput_docs_per_sec": 5114.6
+    }
+  }
+}

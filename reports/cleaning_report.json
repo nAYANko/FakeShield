@@ -1,0 +1,50 @@
+{
+  "raw_rows": {
+    "fake": 23481,
+    "real": 21417
+  },
+  "leakage_evidence": {
+    "fake": {
+      "share_with_reuters_tag": 0.0004,
+      "subjects": [
+        "Government News",
+        "Middle-east",
+        "News",
+        "US_News",
+        "left-news",
+        "politics"
+      ]
+    },
+    "real": {
+      "share_with_reuters_tag": 0.9921,
+      "subjects": [
+        "politicsNews",
+        "worldnews"
+      ]
+    }
+  },
+  "isot_cleaning": {
+    "removed_short_or_empty": 677,
+    "conflicting_texts_removed": 0,
+    "exact_duplicates_removed": 5879,
+    "final_rows": 38342,
+    "by_split_and_label": {
+      "test_real": 3137,
+      "train_real": 14636,
+      "val_fake": 2523,
+      "test_fake": 2668,
+      "val_real": 3147,
+      "train_fake": 12231
+    }
+  },
+  "mcintire_cleaning": {
+    "raw_rows": 6335,
+    "after_short_and_dedup": 6211,
+    "removed_overlap_with_isot_titles": 14,
+    "final_rows": 6197,
+    "by_label": {
+      "fake": 3082,
+      "real": 3115
+    }
+  }
+}

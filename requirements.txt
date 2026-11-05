@@ -1,0 +1,13 @@
+# Python 3.10 - 3.12 recommended. Java 17 or 21 must be installed (Spark 4 requirement).
+pyspark==4.0.1
+pandas>=2.1
+pyarrow>=14
+numpy
+matplotlib
+streamlit>=1.37
+plotly>=5.20
+kafka-python-ng>=2.2
+feedparser>=6.0
+setuptools            # spark-nlp 7.0.0 still imports distutils, removed in Python 3.12
+# Optional - only for src/03_sparknlp_pipeline.py (downloads jars/models on first run)
+# spark-nlp==7.0.0

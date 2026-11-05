@@ -1,0 +1,27 @@
+{
+  "articles_classified": 1000,
+  "unique_ids": 1000,
+  "flagged_fake": 592,
+  "classified_real": 408,
+  "live_accuracy_all_labelled": 0.768,
+  "live_accuracy_by_source": {
+    "ISOT test split": {
+      "accuracy": 0.9693,
+      "n": 488
+    },
+    "McIntire (unseen dataset)": {
+      "accuracy": 0.5762,
+      "n": 512
+    }
+  },
+  "latency_ms": {
+    "mean": 1148.2,
+    "50%": 1141.6,
+    "95%": 2055.0,
+    "max": 2224.5
+  },
+  "micro_batches": 45,
+  "mean_batch_rows": 22.2,
+  "mean_batch_seconds": 0.573,
+  "model": "logistic_regression"
+}

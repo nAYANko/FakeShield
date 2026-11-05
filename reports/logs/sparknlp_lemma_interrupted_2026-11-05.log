@@ -1,0 +1,880 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+:: loading settings :: url = jar:file:/Users/krishuppal/Downloads/FakeNewsDetection/.venv/lib/python3.12/site-packages/pyspark/jars/ivy-2.5.3.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /Users/krishuppal/.ivy2.5.2/cache
+The jars for the packages stored in: /Users/krishuppal/.ivy2.5.2/jars
+com.johnsnowlabs.nlp#spark-nlp_2.13 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-4a11ef39-5747-4379-9e30-1d390264d8da;1.0
+	confs: [default]
+	found com.johnsnowlabs.nlp#spark-nlp_2.13;7.0.0 in central
+	found com.typesafe#config;1.4.2 in central
+	found org.rocksdb#rocksdbjni;6.29.5 in central
+	found com.amazonaws#aws-java-sdk-s3;1.12.500 in central
+	found com.amazonaws#aws-java-sdk-kms;1.12.500 in central
+	found com.amazonaws#aws-java-sdk-core;1.12.500 in central
+	found commons-logging#commons-logging;1.1.3 in central
+	found commons-codec#commons-codec;1.15 in central
+	found org.apache.httpcomponents#httpclient;4.5.13 in central
+	found org.apache.httpcomponents#httpcore;4.4.13 in central
+	found software.amazon.ion#ion-java;1.0.2 in central
+	found joda-time#joda-time;2.8.1 in central
+	found com.amazonaws#jmespath-java;1.12.500 in central
+	found com.github.universal-automata#liblevenshtein;3.0.0 in central
+	found it.unimi.dsi#fastutil;7.0.12 in central
+	found com.google.cloud#google-cloud-storage;2.20.1 in central
+	found com.google.guava#guava;31.1-jre in central
+	found com.google.guava#failureaccess;1.0.1 in central
+	found com.google.guava#listenablefuture;9999.0-empty-to-avoid-conflict-with-guava in central
+	found com.google.errorprone#error_prone_annotations;2.18.0 in central
+	found com.google.j2objc#j2objc-annotations;1.3 in central
+	found com.google.http-client#google-http-client;1.43.0 in central
+	found io.opencensus#opencensus-contrib-http-util;0.31.1 in central
+	found com.google.http-client#google-http-client-jackson2;1.43.0 in central
+	found com.google.http-client#google-http-client-gson;1.43.0 in central
+	found com.google.api-client#google-api-client;2.2.0 in central
+	found com.google.oauth-client#google-oauth-client;1.34.1 in central
+	found com.google.http-client#google-http-client-apache-v2;1.43.0 in central
+	found com.google.apis#google-api-services-storage;v1-rev20220705-2.0.0 in central
+	found com.google.code.gson#gson;2.10.1 in central
+	found com.google.cloud#google-cloud-core;2.12.0 in central
+	found io.grpc#grpc-context;1.53.0 in central
+	found com.google.auto.value#auto-value-annotations;1.10.1 in central
+	found com.google.auto.value#auto-value;1.10.1 in central
+	found javax.annotation#javax.annotation-api;1.3.2 in central
+	found com.google.cloud#google-cloud-core-http;2.12.0 in central
+	found com.google.http-client#google-http-client-appengine;1.43.0 in central
+	found com.google.api#gax-httpjson;0.108.2 in central
+	found com.google.cloud#google-cloud-core-grpc;2.12.0 in central
+	found io.grpc#grpc-alts;1.53.0 in central
+	found io.grpc#grpc-grpclb;1.53.0 in central
+	found org.conscrypt#conscrypt-openjdk-uber;2.5.2 in central
+	found io.grpc#grpc-auth;1.53.0 in central
+	found io.grpc#grpc-protobuf;1.53.0 in central
+	found io.grpc#grpc-protobuf-lite;1.53.0 in central
+	found io.grpc#grpc-core;1.53.0 in central
+	found com.google.api#gax;2.23.2 in central
+	found com.google.api#gax-grpc;2.23.2 in central
+	found com.google.auth#google-auth-library-credentials;1.16.0 in central
+	found com.google.auth#google-auth-library-oauth2-http;1.16.0 in central
+	found com.google.api#api-common;2.6.2 in central
+	found io.opencensus#opencensus-api;0.31.1 in central
+	found com.google.api.grpc#proto-google-iam-v1;1.9.2 in central
+	found com.google.api.grpc#proto-google-common-protos;2.14.2 in central
+	found org.threeten#threetenbp;1.6.5 in central
+	found com.google.api.grpc#proto-google-cloud-storage-v2;2.20.1-alpha in central
+	found com.google.api.grpc#grpc-google-cloud-storage-v2;2.20.1-alpha in central
+	found com.google.api.grpc#gapic-google-cloud-storage-v2;2.20.1-alpha in central
+	found com.google.code.findbugs#jsr305;3.0.2 in central
+	found io.grpc#grpc-api;1.53.0 in central
+	found io.grpc#grpc-stub;1.53.0 in central
+	found org.checkerframework#checker-qual;3.31.0 in central
+	found io.perfmark#perfmark-api;0.26.0 in central
+	found com.google.android#annotations;4.1.1.4 in central
+	found org.codehaus.mojo#animal-sniffer-annotations;1.22 in central
+	found io.opencensus#opencensus-proto;0.2.0 in central
+	found io.grpc#grpc-services;1.53.0 in central
+	found com.google.re2j#re2j;1.6 in central
+	found io.grpc#grpc-netty-shaded;1.53.0 in central
+	found io.grpc#grpc-googleapis;1.53.0 in central
+	found io.grpc#grpc-xds;1.53.0 in central
+	found com.navigamez#greex;1.0 in central
+	found dk.brics.automaton#automaton;1.11-8 in central
+	found org.jsoup#jsoup;1.18.2 in central
+	found jakarta.mail#jakarta.mail-api;2.1.3 in central
+	found jakarta.activation#jakarta.activation-api;2.1.3 in central
+	found org.eclipse.angus#angus-mail;2.0.3 in central
+	found org.eclipse.angus#angus-activation;2.0.2 in central
+	found org.apache.poi#poi-ooxml;5.4.1 in central
+	found org.apache.poi#poi;5.4.1 in central
+	found commons-codec#commons-codec;1.18.0 in central
+	found org.apache.commons#commons-collections4;4.4 in central
+	found org.apache.commons#commons-math3;3.6.1 in central
+	found commons-io#commons-io;2.18.0 in central
+	found com.zaxxer#SparseBitSet;1.3 in central
+	found org.apache.poi#poi-ooxml-lite;5.4.1 in central
+	found org.apache.xmlbeans#xmlbeans;5.3.0 in central
+	found org.apache.commons#commons-compress;1.27.1 in central
+	found org.apache.commons#commons-lang3;3.16.0 in central
+	found com.github.virtuald#curvesapi;1.08 in central
+	found org.apache.poi#poi-ooxml-full;5.4.1 in central
+	found org.apache.poi#poi-scratchpad;5.4.1 in central
+	found org.apache.pdfbox#pdfbox;2.0.28 in central
+	found org.apache.pdfbox#fontbox;2.0.28 in central
+	found com.vladsch.flexmark#flexmark-all;0.61.34 in central
+	found com.vladsch.flexmark#flexmark;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-util-ast;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-util-collection;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-util-misc;0.61.34 in central
+	found org.jetbrains#annotations;15.0 in central
+	found com.vladsch.flexmark#flexmark-util-data;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-util-sequence;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-util-visitor;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-util-builder;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-util-dependency;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-util-format;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-util-html;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-abbreviation;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-util;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-util-options;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-autolink;0.61.34 in central
+	found org.nibor.autolink#autolink;0.6.0 in central
+	found com.vladsch.flexmark#flexmark-ext-admonition;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-anchorlink;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-aside;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-jira-converter;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-gfm-strikethrough;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-tables;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-wikilink;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-ins;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-superscript;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-attributes;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-definition;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-emoji;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-enumerated-reference;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-escaped-character;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-footnotes;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-gfm-issues;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-gfm-tasklist;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-gfm-users;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-gitlab;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-jekyll-front-matter;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-yaml-front-matter;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-jekyll-tag;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-media-tags;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-macros;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-xwiki-macros;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-toc;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-typographic;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-ext-youtube-embedded;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-html2md-converter;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-pdf-converter;0.61.34 in central
+	found com.openhtmltopdf#openhtmltopdf-core;1.0.0 in central
+	found com.openhtmltopdf#openhtmltopdf-pdfbox;1.0.0 in central
+	found org.apache.pdfbox#xmpbox;2.0.16 in central
+	found de.rototor.pdfbox#graphics2d;0.24 in central
+	found com.openhtmltopdf#openhtmltopdf-rtl-support;1.0.0 in central
+	found com.ibm.icu#icu4j;59.1 in central
+	found com.openhtmltopdf#openhtmltopdf-jsoup-dom-converter;1.0.0 in central
+	found com.vladsch.flexmark#flexmark-profile-pegdown;0.61.34 in central
+	found com.vladsch.flexmark#flexmark-youtrack-converter;0.61.34 in central
+	found org.ccil.cowan.tagsoup#tagsoup;1.2.1 in central
+	found org.json4s#json4s-native_2.13;4.0.7 in central
+	found org.json4s#json4s-core_2.13;4.0.7 in central
+	found org.json4s#json4s-ast_2.13;4.0.7 in central
+	found org.json4s#json4s-scalap_2.13;4.0.7 in central
+	found com.thoughtworks.paranamer#paranamer;2.8 in central
+	found org.json4s#json4s-native-core_2.13;4.0.7 in central
+	found org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 in central
+	found com.johnsnowlabs.nlp#tensorflow-cpu_2.13;0.4.4 in central
+	found com.microsoft.onnxruntime#onnxruntime;1.23.0 in central
+	found com.johnsnowlabs.nlp#jsl-llamacpp-cpu;2.0.4 in central
+	found org.jetbrains#annotations;24.1.0 in central
+	found io.cequence#pinecone-scala-client_2.13;1.3.2 in central
+	found io.cequence#pinecone-scala-core_2.13;1.3.2 in central
+	found io.cequence#ws-client-core_2.13;0.7.1 in central
+	found com.typesafe.akka#akka-stream_2.13;2.6.20 in central
+	found com.typesafe.akka#akka-actor_2.13;2.6.20 in central
+	found org.scala-lang.modules#scala-java8-compat_2.13;1.0.0 in central
+	found com.typesafe.akka#akka-protobuf-v3_2.13;2.6.20 in central
+	found org.reactivestreams#reactive-streams;1.0.3 in central
+	found com.typesafe#ssl-config-core_2.13;0.4.3 in central
+	found org.scala-lang.modules#scala-parser-combinators_2.13;1.1.2 in central
+	found com.typesafe.play#play-json_2.13;2.10.0 in central
+	found com.typesafe.play#play-functional_2.13;2.10.0 in central
+	found org.scala-lang#scala-reflect;2.13.12 in central
+	found com.fasterxml.jackson.datatype#jackson-datatype-jdk8;2.14.3 in central
+	found com.fasterxml.jackson.datatype#jackson-datatype-jsr310;2.14.3 in central
+	found com.typesafe.scala-logging#scala-logging_2.13;3.9.5 in central
+	found org.slf4j#slf4j-api;1.7.36 in central
+	found io.cequence#ws-client-play_2.13;0.7.1 in central
+	found com.typesafe.play#play-ahc-ws-standalone_2.13;2.2.0 in central
+	found com.typesafe.play#play-ws-standalone_2.13;2.2.0 in central
+	found javax.inject#javax.inject;1 in central
+	found com.typesafe#ssl-config-core_2.13;0.6.1 in central
+	found com.typesafe.play#cachecontrol_2.13;2.3.0 in central
+	found org.slf4j#slf4j-api;2.0.7 in central
+	found org.reactivestreams#reactive-streams;1.0.4 in central
+	found com.typesafe.play#shaded-asynchttpclient;2.2.0 in central
+	found com.typesafe.play#shaded-oauth;2.2.0 in central
+	found com.typesafe.play#play-ws-standalone-json_2.13;2.2.0 in central
+	found org.scalactic#scalactic_2.13;3.2.18 in central
+	found com.johnsnowlabs.nlp#jsl-openvino-cpu_2.12;0.2.0 in central
+downloading https://repo1.maven.org/maven2/com/johnsnowlabs/nlp/spark-nlp_2.13/7.0.0/spark-nlp_2.13-7.0.0.jar ...
+	[SUCCESSFUL ] com.johnsnowlabs.nlp#spark-nlp_2.13;7.0.0!spark-nlp_2.13.jar (3995ms)
+downloading https://repo1.maven.org/maven2/com/typesafe/config/1.4.2/config-1.4.2.jar ...
+	[SUCCESSFUL ] com.typesafe#config;1.4.2!config.jar(bundle) (110ms)
+downloading https://repo1.maven.org/maven2/org/rocksdb/rocksdbjni/6.29.5/rocksdbjni-6.29.5.jar ...
+	[SUCCESSFUL ] org.rocksdb#rocksdbjni;6.29.5!rocksdbjni.jar (4358ms)
+downloading https://repo1.maven.org/maven2/com/amazonaws/aws-java-sdk-s3/1.12.500/aws-java-sdk-s3-1.12.500.jar ...
+	[SUCCESSFUL ] com.amazonaws#aws-java-sdk-s3;1.12.500!aws-java-sdk-s3.jar (224ms)
+downloading https://repo1.maven.org/maven2/com/github/universal-automata/liblevenshtein/3.0.0/liblevenshtein-3.0.0.jar ...
+	[SUCCESSFUL ] com.github.universal-automata#liblevenshtein;3.0.0!liblevenshtein.jar (116ms)
+downloading https://repo1.maven.org/maven2/com/google/cloud/google-cloud-storage/2.20.1/google-cloud-storage-2.20.1.jar ...
+	[SUCCESSFUL ] com.google.cloud#google-cloud-storage;2.20.1!google-cloud-storage.jar (171ms)
+downloading https://repo1.maven.org/maven2/com/navigamez/greex/1.0/greex-1.0.jar ...
+	[SUCCESSFUL ] com.navigamez#greex;1.0!greex.jar (94ms)
+downloading https://repo1.maven.org/maven2/org/jsoup/jsoup/1.18.2/jsoup-1.18.2.jar ...
+	[SUCCESSFUL ] org.jsoup#jsoup;1.18.2!jsoup.jar (157ms)
+downloading https://repo1.maven.org/maven2/jakarta/mail/jakarta.mail-api/2.1.3/jakarta.mail-api-2.1.3.jar ...
+	[SUCCESSFUL ] jakarta.mail#jakarta.mail-api;2.1.3!jakarta.mail-api.jar (119ms)
+downloading https://repo1.maven.org/maven2/org/eclipse/angus/angus-mail/2.0.3/angus-mail-2.0.3.jar ...
+	[SUCCESSFUL ] org.eclipse.angus#angus-mail;2.0.3!angus-mail.jar (160ms)
+downloading https://repo1.maven.org/maven2/org/apache/poi/poi-ooxml/5.4.1/poi-ooxml-5.4.1.jar ...
+	[SUCCESSFUL ] org.apache.poi#poi-ooxml;5.4.1!poi-ooxml.jar (292ms)
+downloading https://repo1.maven.org/maven2/org/apache/poi/poi-ooxml-full/5.4.1/poi-ooxml-full-5.4.1.jar ...
+	[SUCCESSFUL ] org.apache.poi#poi-ooxml-full;5.4.1!poi-ooxml-full.jar (927ms)
+downloading https://repo1.maven.org/maven2/org/apache/poi/poi-scratchpad/5.4.1/poi-scratchpad-5.4.1.jar ...
+	[SUCCESSFUL ] org.apache.poi#poi-scratchpad;5.4.1!poi-scratchpad.jar (220ms)
+downloading https://repo1.maven.org/maven2/org/apache/pdfbox/pdfbox/2.0.28/pdfbox-2.0.28.jar ...
+	[SUCCESSFUL ] org.apache.pdfbox#pdfbox;2.0.28!pdfbox.jar(bundle) (231ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-all/0.61.34/flexmark-all-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-all;0.61.34!flexmark-all.jar (98ms)
+downloading https://repo1.maven.org/maven2/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar ...
+	[SUCCESSFUL ] org.ccil.cowan.tagsoup#tagsoup;1.2.1!tagsoup.jar (118ms)
+downloading https://repo1.maven.org/maven2/org/json4s/json4s-native_2.13/4.0.7/json4s-native_2.13-4.0.7.jar ...
+	[SUCCESSFUL ] org.json4s#json4s-native_2.13;4.0.7!json4s-native_2.13.jar (98ms)
+downloading https://repo1.maven.org/maven2/com/johnsnowlabs/nlp/tensorflow-cpu_2.13/0.4.4/tensorflow-cpu_2.13-0.4.4.jar ...
+	[SUCCESSFUL ] com.johnsnowlabs.nlp#tensorflow-cpu_2.13;0.4.4!tensorflow-cpu_2.13.jar (35929ms)
+downloading https://repo1.maven.org/maven2/com/microsoft/onnxruntime/onnxruntime/1.23.0/onnxruntime-1.23.0.jar ...
+	[SUCCESSFUL ] com.microsoft.onnxruntime#onnxruntime;1.23.0!onnxruntime.jar (7043ms)
+downloading https://repo1.maven.org/maven2/com/johnsnowlabs/nlp/jsl-llamacpp-cpu/2.0.4/jsl-llamacpp-cpu-2.0.4.jar ...
+	[SUCCESSFUL ] com.johnsnowlabs.nlp#jsl-llamacpp-cpu;2.0.4!jsl-llamacpp-cpu.jar (439ms)
+downloading https://repo1.maven.org/maven2/io/cequence/pinecone-scala-client_2.13/1.3.2/pinecone-scala-client_2.13-1.3.2.jar ...
+	[SUCCESSFUL ] io.cequence#pinecone-scala-client_2.13;1.3.2!pinecone-scala-client_2.13.jar (120ms)
+downloading https://repo1.maven.org/maven2/com/johnsnowlabs/nlp/jsl-openvino-cpu_2.12/0.2.0/jsl-openvino-cpu_2.12-0.2.0.jar ...
+	[SUCCESSFUL ] com.johnsnowlabs.nlp#jsl-openvino-cpu_2.12;0.2.0!jsl-openvino-cpu_2.12.jar (4452ms)
+downloading https://repo1.maven.org/maven2/com/amazonaws/aws-java-sdk-kms/1.12.500/aws-java-sdk-kms-1.12.500.jar ...
+	[SUCCESSFUL ] com.amazonaws#aws-java-sdk-kms;1.12.500!aws-java-sdk-kms.jar (169ms)
+downloading https://repo1.maven.org/maven2/com/amazonaws/aws-java-sdk-core/1.12.500/aws-java-sdk-core-1.12.500.jar ...
+	[SUCCESSFUL ] com.amazonaws#aws-java-sdk-core;1.12.500!aws-java-sdk-core.jar (191ms)
+downloading https://repo1.maven.org/maven2/com/amazonaws/jmespath-java/1.12.500/jmespath-java-1.12.500.jar ...
+	[SUCCESSFUL ] com.amazonaws#jmespath-java;1.12.500!jmespath-java.jar (94ms)
+downloading https://repo1.maven.org/maven2/commons-logging/commons-logging/1.1.3/commons-logging-1.1.3.jar ...
+	[SUCCESSFUL ] commons-logging#commons-logging;1.1.3!commons-logging.jar (107ms)
+downloading https://repo1.maven.org/maven2/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar ...
+	[SUCCESSFUL ] org.apache.httpcomponents#httpclient;4.5.13!httpclient.jar (165ms)
+downloading https://repo1.maven.org/maven2/software/amazon/ion/ion-java/1.0.2/ion-java-1.0.2.jar ...
+	[SUCCESSFUL ] software.amazon.ion#ion-java;1.0.2!ion-java.jar(bundle) (153ms)
+downloading https://repo1.maven.org/maven2/joda-time/joda-time/2.8.1/joda-time-2.8.1.jar ...
+	[SUCCESSFUL ] joda-time#joda-time;2.8.1!joda-time.jar (169ms)
+downloading https://repo1.maven.org/maven2/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar ...
+	[SUCCESSFUL ] org.apache.httpcomponents#httpcore;4.4.13!httpcore.jar (137ms)
+downloading https://repo1.maven.org/maven2/it/unimi/dsi/fastutil/7.0.12/fastutil-7.0.12.jar ...
+	[SUCCESSFUL ] it.unimi.dsi#fastutil;7.0.12!fastutil.jar (1022ms)
+downloading https://repo1.maven.org/maven2/com/google/guava/guava/31.1-jre/guava-31.1-jre.jar ...
+	[SUCCESSFUL ] com.google.guava#guava;31.1-jre!guava.jar(bundle) (497ms)
+downloading https://repo1.maven.org/maven2/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar ...
+	[SUCCESSFUL ] com.google.guava#failureaccess;1.0.1!failureaccess.jar(bundle) (90ms)
+downloading https://repo1.maven.org/maven2/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar ...
+	[SUCCESSFUL ] com.google.guava#listenablefuture;9999.0-empty-to-avoid-conflict-with-guava!listenablefuture.jar (92ms)
+downloading https://repo1.maven.org/maven2/com/google/errorprone/error_prone_annotations/2.18.0/error_prone_annotations-2.18.0.jar ...
+	[SUCCESSFUL ] com.google.errorprone#error_prone_annotations;2.18.0!error_prone_annotations.jar (93ms)
+downloading https://repo1.maven.org/maven2/com/google/j2objc/j2objc-annotations/1.3/j2objc-annotations-1.3.jar ...
+	[SUCCESSFUL ] com.google.j2objc#j2objc-annotations;1.3!j2objc-annotations.jar (99ms)
+downloading https://repo1.maven.org/maven2/com/google/http-client/google-http-client/1.43.0/google-http-client-1.43.0.jar ...
+	[SUCCESSFUL ] com.google.http-client#google-http-client;1.43.0!google-http-client.jar (133ms)
+downloading https://repo1.maven.org/maven2/io/opencensus/opencensus-contrib-http-util/0.31.1/opencensus-contrib-http-util-0.31.1.jar ...
+	[SUCCESSFUL ] io.opencensus#opencensus-contrib-http-util;0.31.1!opencensus-contrib-http-util.jar (95ms)
+downloading https://repo1.maven.org/maven2/com/google/http-client/google-http-client-jackson2/1.43.0/google-http-client-jackson2-1.43.0.jar ...
+	[SUCCESSFUL ] com.google.http-client#google-http-client-jackson2;1.43.0!google-http-client-jackson2.jar (94ms)
+downloading https://repo1.maven.org/maven2/com/google/http-client/google-http-client-gson/1.43.0/google-http-client-gson-1.43.0.jar ...
+	[SUCCESSFUL ] com.google.http-client#google-http-client-gson;1.43.0!google-http-client-gson.jar (94ms)
+downloading https://repo1.maven.org/maven2/com/google/api-client/google-api-client/2.2.0/google-api-client-2.2.0.jar ...
+	[SUCCESSFUL ] com.google.api-client#google-api-client;2.2.0!google-api-client.jar (164ms)
+downloading https://repo1.maven.org/maven2/com/google/oauth-client/google-oauth-client/1.34.1/google-oauth-client-1.34.1.jar ...
+	[SUCCESSFUL ] com.google.oauth-client#google-oauth-client;1.34.1!google-oauth-client.jar (115ms)
+downloading https://repo1.maven.org/maven2/com/google/http-client/google-http-client-apache-v2/1.43.0/google-http-client-apache-v2-1.43.0.jar ...
+	[SUCCESSFUL ] com.google.http-client#google-http-client-apache-v2;1.43.0!google-http-client-apache-v2.jar (93ms)
+downloading https://repo1.maven.org/maven2/com/google/apis/google-api-services-storage/v1-rev20220705-2.0.0/google-api-services-storage-v1-rev20220705-2.0.0.jar ...
+	[SUCCESSFUL ] com.google.apis#google-api-services-storage;v1-rev20220705-2.0.0!google-api-services-storage.jar (136ms)
+downloading https://repo1.maven.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar ...
+	[SUCCESSFUL ] com.google.code.gson#gson;2.10.1!gson.jar (149ms)
+downloading https://repo1.maven.org/maven2/com/google/cloud/google-cloud-core/2.12.0/google-cloud-core-2.12.0.jar ...
+	[SUCCESSFUL ] com.google.cloud#google-cloud-core;2.12.0!google-cloud-core.jar (190ms)
+downloading https://repo1.maven.org/maven2/io/grpc/grpc-context/1.53.0/grpc-context-1.53.0.jar ...
+	[SUCCESSFUL ] io.grpc#grpc-context;1.53.0!grpc-context.jar (122ms)
+downloading https://repo1.maven.org/maven2/com/google/auto/value/auto-value-annotations/1.10.1/auto-value-annotations-1.10.1.jar ...
+	[SUCCESSFUL ] com.google.auto.value#auto-value-annotations;1.10.1!auto-value-annotations.jar (98ms)
+downloading https://repo1.maven.org/maven2/com/google/auto/value/auto-value/1.10.1/auto-value-1.10.1.jar ...
+	[SUCCESSFUL ] com.google.auto.value#auto-value;1.10.1!auto-value.jar (591ms)
+downloading https://repo1.maven.org/maven2/javax/annotation/javax.annotation-api/1.3.2/javax.annotation-api-1.3.2.jar ...
+	[SUCCESSFUL ] javax.annotation#javax.annotation-api;1.3.2!javax.annotation-api.jar (87ms)
+downloading https://repo1.maven.org/maven2/com/google/cloud/google-cloud-core-http/2.12.0/google-cloud-core-http-2.12.0.jar ...
+	[SUCCESSFUL ] com.google.cloud#google-cloud-core-http;2.12.0!google-cloud-core-http.jar (81ms)
+downloading https://repo1.maven.org/maven2/com/google/http-client/google-http-client-appengine/1.43.0/google-http-client-appengine-1.43.0.jar ...
+	[SUCCESSFUL ] com.google.http-client#google-http-client-appengine;1.43.0!google-http-client-appengine.jar (75ms)
+downloading https://repo1.maven.org/maven2/com/google/api/gax-httpjson/0.108.2/gax-httpjson-0.108.2.jar ...
+	[SUCCESSFUL ] com.google.api#gax-httpjson;0.108.2!gax-httpjson.jar (106ms)
+downloading https://repo1.maven.org/maven2/com/google/cloud/google-cloud-core-grpc/2.12.0/google-cloud-core-grpc-2.12.0.jar ...
+	[SUCCESSFUL ] com.google.cloud#google-cloud-core-grpc;2.12.0!google-cloud-core-grpc.jar (85ms)
+downloading https://repo1.maven.org/maven2/io/grpc/grpc-alts/1.53.0/grpc-alts-1.53.0.jar ...
+	[SUCCESSFUL ] io.grpc#grpc-alts;1.53.0!grpc-alts.jar (141ms)
+downloading https://repo1.maven.org/maven2/io/grpc/grpc-grpclb/1.53.0/grpc-grpclb-1.53.0.jar ...
+	[SUCCESSFUL ] io.grpc#grpc-grpclb;1.53.0!grpc-grpclb.jar (91ms)
+downloading https://repo1.maven.org/maven2/org/conscrypt/conscrypt-openjdk-uber/2.5.2/conscrypt-openjdk-uber-2.5.2.jar ...
+	[SUCCESSFUL ] org.conscrypt#conscrypt-openjdk-uber;2.5.2!conscrypt-openjdk-uber.jar (446ms)
+downloading https://repo1.maven.org/maven2/io/grpc/grpc-auth/1.53.0/grpc-auth-1.53.0.jar ...
+	[SUCCESSFUL ] io.grpc#grpc-auth;1.53.0!grpc-auth.jar (76ms)
+downloading https://repo1.maven.org/maven2/io/grpc/grpc-protobuf/1.53.0/grpc-protobuf-1.53.0.jar ...
+	[SUCCESSFUL ] io.grpc#grpc-protobuf;1.53.0!grpc-protobuf.jar (81ms)
+downloading https://repo1.maven.org/maven2/io/grpc/grpc-protobuf-lite/1.53.0/grpc-protobuf-lite-1.53.0.jar ...
+	[SUCCESSFUL ] io.grpc#grpc-protobuf-lite;1.53.0!grpc-protobuf-lite.jar (79ms)
+downloading https://repo1.maven.org/maven2/io/grpc/grpc-core/1.53.0/grpc-core-1.53.0.jar ...
+	[SUCCESSFUL ] io.grpc#grpc-core;1.53.0!grpc-core.jar (161ms)
+downloading https://repo1.maven.org/maven2/com/google/api/gax/2.23.2/gax-2.23.2.jar ...
+	[SUCCESSFUL ] com.google.api#gax;2.23.2!gax.jar (98ms)
+downloading https://repo1.maven.org/maven2/com/google/api/gax-grpc/2.23.2/gax-grpc-2.23.2.jar ...
+	[SUCCESSFUL ] com.google.api#gax-grpc;2.23.2!gax-grpc.jar (125ms)
+downloading https://repo1.maven.org/maven2/com/google/auth/google-auth-library-credentials/1.16.0/google-auth-library-credentials-1.16.0.jar ...
+	[SUCCESSFUL ] com.google.auth#google-auth-library-credentials;1.16.0!google-auth-library-credentials.jar (76ms)
+downloading https://repo1.maven.org/maven2/com/google/auth/google-auth-library-oauth2-http/1.16.0/google-auth-library-oauth2-http-1.16.0.jar ...
+	[SUCCESSFUL ] com.google.auth#google-auth-library-oauth2-http;1.16.0!google-auth-library-oauth2-http.jar (107ms)
+downloading https://repo1.maven.org/maven2/com/google/api/api-common/2.6.2/api-common-2.6.2.jar ...
+	[SUCCESSFUL ] com.google.api#api-common;2.6.2!api-common.jar (84ms)
+downloading https://repo1.maven.org/maven2/io/opencensus/opencensus-api/0.31.1/opencensus-api-0.31.1.jar ...
+	[SUCCESSFUL ] io.opencensus#opencensus-api;0.31.1!opencensus-api.jar (121ms)
+downloading https://repo1.maven.org/maven2/com/google/api/grpc/proto-google-iam-v1/1.9.2/proto-google-iam-v1-1.9.2.jar ...
+	[SUCCESSFUL ] com.google.api.grpc#proto-google-iam-v1;1.9.2!proto-google-iam-v1.jar (131ms)
+downloading https://repo1.maven.org/maven2/com/google/api/grpc/proto-google-common-protos/2.14.2/proto-google-common-protos-2.14.2.jar ...
+	[SUCCESSFUL ] com.google.api.grpc#proto-google-common-protos;2.14.2!proto-google-common-protos.jar (461ms)
+downloading https://repo1.maven.org/maven2/org/threeten/threetenbp/1.6.5/threetenbp-1.6.5.jar ...
+	[SUCCESSFUL ] org.threeten#threetenbp;1.6.5!threetenbp.jar (165ms)
+downloading https://repo1.maven.org/maven2/com/google/api/grpc/proto-google-cloud-storage-v2/2.20.1-alpha/proto-google-cloud-storage-v2-2.20.1-alpha.jar ...
+	[SUCCESSFUL ] com.google.api.grpc#proto-google-cloud-storage-v2;2.20.1-alpha!proto-google-cloud-storage-v2.jar (262ms)
+downloading https://repo1.maven.org/maven2/com/google/api/grpc/grpc-google-cloud-storage-v2/2.20.1-alpha/grpc-google-cloud-storage-v2-2.20.1-alpha.jar ...
+	[SUCCESSFUL ] com.google.api.grpc#grpc-google-cloud-storage-v2;2.20.1-alpha!grpc-google-cloud-storage-v2.jar (103ms)
+downloading https://repo1.maven.org/maven2/com/google/api/grpc/gapic-google-cloud-storage-v2/2.20.1-alpha/gapic-google-cloud-storage-v2-2.20.1-alpha.jar ...
+	[SUCCESSFUL ] com.google.api.grpc#gapic-google-cloud-storage-v2;2.20.1-alpha!gapic-google-cloud-storage-v2.jar (117ms)
+downloading https://repo1.maven.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar ...
+	[SUCCESSFUL ] com.google.code.findbugs#jsr305;3.0.2!jsr305.jar (89ms)
+downloading https://repo1.maven.org/maven2/io/grpc/grpc-api/1.53.0/grpc-api-1.53.0.jar ...
+	[SUCCESSFUL ] io.grpc#grpc-api;1.53.0!grpc-api.jar (144ms)
+downloading https://repo1.maven.org/maven2/io/grpc/grpc-stub/1.53.0/grpc-stub-1.53.0.jar ...
+	[SUCCESSFUL ] io.grpc#grpc-stub;1.53.0!grpc-stub.jar (104ms)
+downloading https://repo1.maven.org/maven2/org/checkerframework/checker-qual/3.31.0/checker-qual-3.31.0.jar ...
+	[SUCCESSFUL ] org.checkerframework#checker-qual;3.31.0!checker-qual.jar (136ms)
+downloading https://repo1.maven.org/maven2/io/perfmark/perfmark-api/0.26.0/perfmark-api-0.26.0.jar ...
+	[SUCCESSFUL ] io.perfmark#perfmark-api;0.26.0!perfmark-api.jar (96ms)
+downloading https://repo1.maven.org/maven2/com/google/android/annotations/4.1.1.4/annotations-4.1.1.4.jar ...
+	[SUCCESSFUL ] com.google.android#annotations;4.1.1.4!annotations.jar (88ms)
+downloading https://repo1.maven.org/maven2/org/codehaus/mojo/animal-sniffer-annotations/1.22/animal-sniffer-annotations-1.22.jar ...
+	[SUCCESSFUL ] org.codehaus.mojo#animal-sniffer-annotations;1.22!animal-sniffer-annotations.jar (118ms)
+downloading https://repo1.maven.org/maven2/io/opencensus/opencensus-proto/0.2.0/opencensus-proto-0.2.0.jar ...
+	[SUCCESSFUL ] io.opencensus#opencensus-proto;0.2.0!opencensus-proto.jar (185ms)
+downloading https://repo1.maven.org/maven2/io/grpc/grpc-services/1.53.0/grpc-services-1.53.0.jar ...
+	[SUCCESSFUL ] io.grpc#grpc-services;1.53.0!grpc-services.jar (178ms)
+downloading https://repo1.maven.org/maven2/com/google/re2j/re2j/1.6/re2j-1.6.jar ...
+	[SUCCESSFUL ] com.google.re2j#re2j;1.6!re2j.jar (83ms)
+downloading https://repo1.maven.org/maven2/io/grpc/grpc-netty-shaded/1.53.0/grpc-netty-shaded-1.53.0.jar ...
+	[SUCCESSFUL ] io.grpc#grpc-netty-shaded;1.53.0!grpc-netty-shaded.jar (769ms)
+downloading https://repo1.maven.org/maven2/io/grpc/grpc-googleapis/1.53.0/grpc-googleapis-1.53.0.jar ...
+	[SUCCESSFUL ] io.grpc#grpc-googleapis;1.53.0!grpc-googleapis.jar (95ms)
+downloading https://repo1.maven.org/maven2/io/grpc/grpc-xds/1.53.0/grpc-xds-1.53.0.jar ...
+	[SUCCESSFUL ] io.grpc#grpc-xds;1.53.0!grpc-xds.jar (606ms)
+downloading https://repo1.maven.org/maven2/dk/brics/automaton/automaton/1.11-8/automaton-1.11-8.jar ...
+	[SUCCESSFUL ] dk.brics.automaton#automaton;1.11-8!automaton.jar (81ms)
+downloading https://repo1.maven.org/maven2/jakarta/activation/jakarta.activation-api/2.1.3/jakarta.activation-api-2.1.3.jar ...
+	[SUCCESSFUL ] jakarta.activation#jakarta.activation-api;2.1.3!jakarta.activation-api.jar (212ms)
+downloading https://repo1.maven.org/maven2/org/eclipse/angus/angus-activation/2.0.2/angus-activation-2.0.2.jar ...
+	[SUCCESSFUL ] org.eclipse.angus#angus-activation;2.0.2!angus-activation.jar (117ms)
+downloading https://repo1.maven.org/maven2/org/apache/poi/poi/5.4.1/poi-5.4.1.jar ...
+	[SUCCESSFUL ] org.apache.poi#poi;5.4.1!poi.jar (235ms)
+downloading https://repo1.maven.org/maven2/org/apache/poi/poi-ooxml-lite/5.4.1/poi-ooxml-lite-5.4.1.jar ...
+	[SUCCESSFUL ] org.apache.poi#poi-ooxml-lite;5.4.1!poi-ooxml-lite.jar (306ms)
+downloading https://repo1.maven.org/maven2/org/apache/xmlbeans/xmlbeans/5.3.0/xmlbeans-5.3.0.jar ...
+	[SUCCESSFUL ] org.apache.xmlbeans#xmlbeans;5.3.0!xmlbeans.jar (194ms)
+downloading https://repo1.maven.org/maven2/org/apache/commons/commons-compress/1.27.1/commons-compress-1.27.1.jar ...
+	[SUCCESSFUL ] org.apache.commons#commons-compress;1.27.1!commons-compress.jar (136ms)
+downloading https://repo1.maven.org/maven2/commons-io/commons-io/2.18.0/commons-io-2.18.0.jar ...
+	[SUCCESSFUL ] commons-io#commons-io;2.18.0!commons-io.jar (128ms)
+downloading https://repo1.maven.org/maven2/com/github/virtuald/curvesapi/1.08/curvesapi-1.08.jar ...
+	[SUCCESSFUL ] com.github.virtuald#curvesapi;1.08!curvesapi.jar (117ms)
+downloading https://repo1.maven.org/maven2/org/apache/commons/commons-collections4/4.4/commons-collections4-4.4.jar ...
+	[SUCCESSFUL ] org.apache.commons#commons-collections4;4.4!commons-collections4.jar (141ms)
+downloading https://repo1.maven.org/maven2/commons-codec/commons-codec/1.18.0/commons-codec-1.18.0.jar ...
+	[SUCCESSFUL ] commons-codec#commons-codec;1.18.0!commons-codec.jar (120ms)
+downloading https://repo1.maven.org/maven2/org/apache/commons/commons-math3/3.6.1/commons-math3-3.6.1.jar ...
+	[SUCCESSFUL ] org.apache.commons#commons-math3;3.6.1!commons-math3.jar (247ms)
+downloading https://repo1.maven.org/maven2/com/zaxxer/SparseBitSet/1.3/SparseBitSet-1.3.jar ...
+	[SUCCESSFUL ] com.zaxxer#SparseBitSet;1.3!SparseBitSet.jar (95ms)
+downloading https://repo1.maven.org/maven2/org/apache/commons/commons-lang3/3.16.0/commons-lang3-3.16.0.jar ...
+	[SUCCESSFUL ] org.apache.commons#commons-lang3;3.16.0!commons-lang3.jar (145ms)
+downloading https://repo1.maven.org/maven2/org/apache/pdfbox/fontbox/2.0.28/fontbox-2.0.28.jar ...
+	[SUCCESSFUL ] org.apache.pdfbox#fontbox;2.0.28!fontbox.jar(bundle) (173ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark/0.61.34/flexmark-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark;0.61.34!flexmark.jar (217ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-abbreviation/0.61.34/flexmark-ext-abbreviation-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-abbreviation;0.61.34!flexmark-ext-abbreviation.jar (95ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-admonition/0.61.34/flexmark-ext-admonition-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-admonition;0.61.34!flexmark-ext-admonition.jar (101ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-anchorlink/0.61.34/flexmark-ext-anchorlink-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-anchorlink;0.61.34!flexmark-ext-anchorlink.jar (107ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-aside/0.61.34/flexmark-ext-aside-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-aside;0.61.34!flexmark-ext-aside.jar (142ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-attributes/0.61.34/flexmark-ext-attributes-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-attributes;0.61.34!flexmark-ext-attributes.jar (95ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-autolink/0.61.34/flexmark-ext-autolink-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-autolink;0.61.34!flexmark-ext-autolink.jar (154ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-definition/0.61.34/flexmark-ext-definition-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-definition;0.61.34!flexmark-ext-definition.jar (97ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-emoji/0.61.34/flexmark-ext-emoji-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-emoji;0.61.34!flexmark-ext-emoji.jar (110ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-enumerated-reference/0.61.34/flexmark-ext-enumerated-reference-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-enumerated-reference;0.61.34!flexmark-ext-enumerated-reference.jar (233ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-escaped-character/0.61.34/flexmark-ext-escaped-character-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-escaped-character;0.61.34!flexmark-ext-escaped-character.jar (280ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-footnotes/0.61.34/flexmark-ext-footnotes-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-footnotes;0.61.34!flexmark-ext-footnotes.jar (177ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-gfm-issues/0.61.34/flexmark-ext-gfm-issues-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-gfm-issues;0.61.34!flexmark-ext-gfm-issues.jar (128ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-gfm-strikethrough/0.61.34/flexmark-ext-gfm-strikethrough-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-gfm-strikethrough;0.61.34!flexmark-ext-gfm-strikethrough.jar (135ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-gfm-tasklist/0.61.34/flexmark-ext-gfm-tasklist-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-gfm-tasklist;0.61.34!flexmark-ext-gfm-tasklist.jar (127ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-gfm-users/0.61.34/flexmark-ext-gfm-users-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-gfm-users;0.61.34!flexmark-ext-gfm-users.jar (116ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-gitlab/0.61.34/flexmark-ext-gitlab-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-gitlab;0.61.34!flexmark-ext-gitlab.jar (165ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-jekyll-front-matter/0.61.34/flexmark-ext-jekyll-front-matter-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-jekyll-front-matter;0.61.34!flexmark-ext-jekyll-front-matter.jar (116ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-jekyll-tag/0.61.34/flexmark-ext-jekyll-tag-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-jekyll-tag;0.61.34!flexmark-ext-jekyll-tag.jar (150ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-media-tags/0.61.34/flexmark-ext-media-tags-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-media-tags;0.61.34!flexmark-ext-media-tags.jar (111ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-macros/0.61.34/flexmark-ext-macros-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-macros;0.61.34!flexmark-ext-macros.jar (126ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-ins/0.61.34/flexmark-ext-ins-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-ins;0.61.34!flexmark-ext-ins.jar (149ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-xwiki-macros/0.61.34/flexmark-ext-xwiki-macros-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-xwiki-macros;0.61.34!flexmark-ext-xwiki-macros.jar (157ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-superscript/0.61.34/flexmark-ext-superscript-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-superscript;0.61.34!flexmark-ext-superscript.jar (88ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-tables/0.61.34/flexmark-ext-tables-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-tables;0.61.34!flexmark-ext-tables.jar (262ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-toc/0.61.34/flexmark-ext-toc-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-toc;0.61.34!flexmark-ext-toc.jar (177ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-typographic/0.61.34/flexmark-ext-typographic-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-typographic;0.61.34!flexmark-ext-typographic.jar (106ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-wikilink/0.61.34/flexmark-ext-wikilink-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-wikilink;0.61.34!flexmark-ext-wikilink.jar (118ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-yaml-front-matter/0.61.34/flexmark-ext-yaml-front-matter-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-yaml-front-matter;0.61.34!flexmark-ext-yaml-front-matter.jar (104ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-ext-youtube-embedded/0.61.34/flexmark-ext-youtube-embedded-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-ext-youtube-embedded;0.61.34!flexmark-ext-youtube-embedded.jar (218ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-html2md-converter/0.61.34/flexmark-html2md-converter-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-html2md-converter;0.61.34!flexmark-html2md-converter.jar (149ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-jira-converter/0.61.34/flexmark-jira-converter-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-jira-converter;0.61.34!flexmark-jira-converter.jar (81ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-pdf-converter/0.61.34/flexmark-pdf-converter-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-pdf-converter;0.61.34!flexmark-pdf-converter.jar (85ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-profile-pegdown/0.61.34/flexmark-profile-pegdown-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-profile-pegdown;0.61.34!flexmark-profile-pegdown.jar (84ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-util-ast/0.61.34/flexmark-util-ast-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-util-ast;0.61.34!flexmark-util-ast.jar (142ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-util-builder/0.61.34/flexmark-util-builder-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-util-builder;0.61.34!flexmark-util-builder.jar (172ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-util-collection/0.61.34/flexmark-util-collection-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-util-collection;0.61.34!flexmark-util-collection.jar (113ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-util-data/0.61.34/flexmark-util-data-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-util-data;0.61.34!flexmark-util-data.jar (100ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-util-dependency/0.61.34/flexmark-util-dependency-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-util-dependency;0.61.34!flexmark-util-dependency.jar (92ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-util-format/0.61.34/flexmark-util-format-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-util-format;0.61.34!flexmark-util-format.jar (153ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-util-html/0.61.34/flexmark-util-html-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-util-html;0.61.34!flexmark-util-html.jar (113ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-util-misc/0.61.34/flexmark-util-misc-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-util-misc;0.61.34!flexmark-util-misc.jar (125ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-util-options/0.61.34/flexmark-util-options-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-util-options;0.61.34!flexmark-util-options.jar (85ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-util-sequence/0.61.34/flexmark-util-sequence-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-util-sequence;0.61.34!flexmark-util-sequence.jar (246ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-util-visitor/0.61.34/flexmark-util-visitor-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-util-visitor;0.61.34!flexmark-util-visitor.jar (78ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-youtrack-converter/0.61.34/flexmark-youtrack-converter-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-youtrack-converter;0.61.34!flexmark-youtrack-converter.jar (78ms)
+downloading https://repo1.maven.org/maven2/com/vladsch/flexmark/flexmark-util/0.61.34/flexmark-util-0.61.34.jar ...
+	[SUCCESSFUL ] com.vladsch.flexmark#flexmark-util;0.61.34!flexmark-util.jar (84ms)
+downloading https://repo1.maven.org/maven2/org/nibor/autolink/autolink/0.6.0/autolink-0.6.0.jar ...
+	[SUCCESSFUL ] org.nibor.autolink#autolink;0.6.0!autolink.jar (81ms)
+downloading https://repo1.maven.org/maven2/com/openhtmltopdf/openhtmltopdf-core/1.0.0/openhtmltopdf-core-1.0.0.jar ...
+	[SUCCESSFUL ] com.openhtmltopdf#openhtmltopdf-core;1.0.0!openhtmltopdf-core.jar (556ms)
+downloading https://repo1.maven.org/maven2/com/openhtmltopdf/openhtmltopdf-pdfbox/1.0.0/openhtmltopdf-pdfbox-1.0.0.jar ...
+	[SUCCESSFUL ] com.openhtmltopdf#openhtmltopdf-pdfbox;1.0.0!openhtmltopdf-pdfbox.jar (169ms)
+downloading https://repo1.maven.org/maven2/com/openhtmltopdf/openhtmltopdf-rtl-support/1.0.0/openhtmltopdf-rtl-support-1.0.0.jar ...
+	[SUCCESSFUL ] com.openhtmltopdf#openhtmltopdf-rtl-support;1.0.0!openhtmltopdf-rtl-support.jar (84ms)
+downloading https://repo1.maven.org/maven2/com/openhtmltopdf/openhtmltopdf-jsoup-dom-converter/1.0.0/openhtmltopdf-jsoup-dom-converter-1.0.0.jar ...
+	[SUCCESSFUL ] com.openhtmltopdf#openhtmltopdf-jsoup-dom-converter;1.0.0!openhtmltopdf-jsoup-dom-converter.jar (85ms)
+downloading https://repo1.maven.org/maven2/org/apache/pdfbox/xmpbox/2.0.16/xmpbox-2.0.16.jar ...
+	[SUCCESSFUL ] org.apache.pdfbox#xmpbox;2.0.16!xmpbox.jar(bundle) (111ms)
+downloading https://repo1.maven.org/maven2/de/rototor/pdfbox/graphics2d/0.24/graphics2d-0.24.jar ...
+	[SUCCESSFUL ] de.rototor.pdfbox#graphics2d;0.24!graphics2d.jar (108ms)
+downloading https://repo1.maven.org/maven2/com/ibm/icu/icu4j/59.1/icu4j-59.1.jar ...
+	[SUCCESSFUL ] com.ibm.icu#icu4j;59.1!icu4j.jar (1549ms)
+downloading https://repo1.maven.org/maven2/org/json4s/json4s-core_2.13/4.0.7/json4s-core_2.13-4.0.7.jar ...
+	[SUCCESSFUL ] org.json4s#json4s-core_2.13;4.0.7!json4s-core_2.13.jar (114ms)
+downloading https://repo1.maven.org/maven2/org/json4s/json4s-native-core_2.13/4.0.7/json4s-native-core_2.13-4.0.7.jar ...
+	[SUCCESSFUL ] org.json4s#json4s-native-core_2.13;4.0.7!json4s-native-core_2.13.jar (114ms)
+downloading https://repo1.maven.org/maven2/org/json4s/json4s-ast_2.13/4.0.7/json4s-ast_2.13-4.0.7.jar ...
+	[SUCCESSFUL ] org.json4s#json4s-ast_2.13;4.0.7!json4s-ast_2.13.jar (129ms)
+downloading https://repo1.maven.org/maven2/org/json4s/json4s-scalap_2.13/4.0.7/json4s-scalap_2.13-4.0.7.jar ...
+	[SUCCESSFUL ] org.json4s#json4s-scalap_2.13;4.0.7!json4s-scalap_2.13.jar (137ms)
+downloading https://repo1.maven.org/maven2/com/thoughtworks/paranamer/paranamer/2.8/paranamer-2.8.jar ...
+	[SUCCESSFUL ] com.thoughtworks.paranamer#paranamer;2.8!paranamer.jar(bundle) (74ms)
+downloading https://repo1.maven.org/maven2/org/jetbrains/annotations/24.1.0/annotations-24.1.0.jar ...
+	[SUCCESSFUL ] org.jetbrains#annotations;24.1.0!annotations.jar (84ms)
+downloading https://repo1.maven.org/maven2/io/cequence/pinecone-scala-core_2.13/1.3.2/pinecone-scala-core_2.13-1.3.2.jar ...
+	[SUCCESSFUL ] io.cequence#pinecone-scala-core_2.13;1.3.2!pinecone-scala-core_2.13.jar (96ms)
+downloading https://repo1.maven.org/maven2/io/cequence/ws-client-core_2.13/0.7.1/ws-client-core_2.13-0.7.1.jar ...
+	[SUCCESSFUL ] io.cequence#ws-client-core_2.13;0.7.1!ws-client-core_2.13.jar (96ms)
+downloading https://repo1.maven.org/maven2/io/cequence/ws-client-play_2.13/0.7.1/ws-client-play_2.13-0.7.1.jar ...
+	[SUCCESSFUL ] io.cequence#ws-client-play_2.13;0.7.1!ws-client-play_2.13.jar (87ms)
+downloading https://repo1.maven.org/maven2/org/scalactic/scalactic_2.13/3.2.18/scalactic_2.13-3.2.18.jar ...
+	[SUCCESSFUL ] org.scalactic#scalactic_2.13;3.2.18!scalactic_2.13.jar(bundle) (166ms)
+downloading https://repo1.maven.org/maven2/com/typesafe/akka/akka-stream_2.13/2.6.20/akka-stream_2.13-2.6.20.jar ...
+	[SUCCESSFUL ] com.typesafe.akka#akka-stream_2.13;2.6.20!akka-stream_2.13.jar (355ms)
+downloading https://repo1.maven.org/maven2/com/typesafe/play/play-json_2.13/2.10.0/play-json_2.13-2.10.0.jar ...
+	[SUCCESSFUL ] com.typesafe.play#play-json_2.13;2.10.0!play-json_2.13.jar (148ms)
+downloading https://repo1.maven.org/maven2/com/typesafe/scala-logging/scala-logging_2.13/3.9.5/scala-logging_2.13-3.9.5.jar ...
+	[SUCCESSFUL ] com.typesafe.scala-logging#scala-logging_2.13;3.9.5!scala-logging_2.13.jar(bundle) (109ms)
+downloading https://repo1.maven.org/maven2/com/typesafe/akka/akka-actor_2.13/2.6.20/akka-actor_2.13-2.6.20.jar ...
+	[SUCCESSFUL ] com.typesafe.akka#akka-actor_2.13;2.6.20!akka-actor_2.13.jar (251ms)
+downloading https://repo1.maven.org/maven2/com/typesafe/akka/akka-protobuf-v3_2.13/2.6.20/akka-protobuf-v3_2.13-2.6.20.jar ...
+	[SUCCESSFUL ] com.typesafe.akka#akka-protobuf-v3_2.13;2.6.20!akka-protobuf-v3_2.13.jar (174ms)
+downloading https://repo1.maven.org/maven2/org/scala-lang/modules/scala-java8-compat_2.13/1.0.0/scala-java8-compat_2.13-1.0.0.jar ...
+	[SUCCESSFUL ] org.scala-lang.modules#scala-java8-compat_2.13;1.0.0!scala-java8-compat_2.13.jar(bundle) (179ms)
+downloading https://repo1.maven.org/maven2/org/scala-lang/modules/scala-parser-combinators_2.13/1.1.2/scala-parser-combinators_2.13-1.1.2.jar ...
+	[SUCCESSFUL ] org.scala-lang.modules#scala-parser-combinators_2.13;1.1.2!scala-parser-combinators_2.13.jar(bundle) (106ms)
+downloading https://repo1.maven.org/maven2/com/typesafe/play/play-functional_2.13/2.10.0/play-functional_2.13-2.10.0.jar ...
+	[SUCCESSFUL ] com.typesafe.play#play-functional_2.13;2.10.0!play-functional_2.13.jar (90ms)
+downloading https://repo1.maven.org/maven2/org/scala-lang/scala-reflect/2.13.12/scala-reflect-2.13.12.jar ...
+	[SUCCESSFUL ] org.scala-lang#scala-reflect;2.13.12!scala-reflect.jar (253ms)
+downloading https://repo1.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.14.3/jackson-datatype-jdk8-2.14.3.jar ...
+	[SUCCESSFUL ] com.fasterxml.jackson.datatype#jackson-datatype-jdk8;2.14.3!jackson-datatype-jdk8.jar(bundle) (94ms)
+downloading https://repo1.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.14.3/jackson-datatype-jsr310-2.14.3.jar ...
+	[SUCCESSFUL ] com.fasterxml.jackson.datatype#jackson-datatype-jsr310;2.14.3!jackson-datatype-jsr310.jar(bundle) (104ms)
+downloading https://repo1.maven.org/maven2/com/typesafe/play/play-ahc-ws-standalone_2.13/2.2.0/play-ahc-ws-standalone_2.13-2.2.0.jar ...
+	[SUCCESSFUL ] com.typesafe.play#play-ahc-ws-standalone_2.13;2.2.0!play-ahc-ws-standalone_2.13.jar (122ms)
+downloading https://repo1.maven.org/maven2/com/typesafe/play/play-ws-standalone-json_2.13/2.2.0/play-ws-standalone-json_2.13-2.2.0.jar ...
+	[SUCCESSFUL ] com.typesafe.play#play-ws-standalone-json_2.13;2.2.0!play-ws-standalone-json_2.13.jar (155ms)
+downloading https://repo1.maven.org/maven2/com/typesafe/play/play-ws-standalone_2.13/2.2.0/play-ws-standalone_2.13-2.2.0.jar ...
+	[SUCCESSFUL ] com.typesafe.play#play-ws-standalone_2.13;2.2.0!play-ws-standalone_2.13.jar (116ms)
+downloading https://repo1.maven.org/maven2/com/typesafe/play/cachecontrol_2.13/2.3.0/cachecontrol_2.13-2.3.0.jar ...
+	[SUCCESSFUL ] com.typesafe.play#cachecontrol_2.13;2.3.0!cachecontrol_2.13.jar (93ms)
+downloading https://repo1.maven.org/maven2/org/slf4j/slf4j-api/2.0.7/slf4j-api-2.0.7.jar ...
+	[SUCCESSFUL ] org.slf4j#slf4j-api;2.0.7!slf4j-api.jar (97ms)
+downloading https://repo1.maven.org/maven2/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar ...
+	[SUCCESSFUL ] org.reactivestreams#reactive-streams;1.0.4!reactive-streams.jar (110ms)
+downloading https://repo1.maven.org/maven2/com/typesafe/play/shaded-asynchttpclient/2.2.0/shaded-asynchttpclient-2.2.0.jar ...
+	[SUCCESSFUL ] com.typesafe.play#shaded-asynchttpclient;2.2.0!shaded-asynchttpclient.jar (3060ms)
+downloading https://repo1.maven.org/maven2/com/typesafe/play/shaded-oauth/2.2.0/shaded-oauth-2.2.0.jar ...
+	[SUCCESSFUL ] com.typesafe.play#shaded-oauth;2.2.0!shaded-oauth.jar (129ms)
+downloading https://repo1.maven.org/maven2/javax/inject/javax.inject/1/javax.inject-1.jar ...
+	[SUCCESSFUL ] javax.inject#javax.inject;1!javax.inject.jar (79ms)
+downloading https://repo1.maven.org/maven2/com/typesafe/ssl-config-core_2.13/0.6.1/ssl-config-core_2.13-0.6.1.jar ...
+	[SUCCESSFUL ] com.typesafe#ssl-config-core_2.13;0.6.1!ssl-config-core_2.13.jar(bundle) (130ms)
+:: resolution report :: resolve 85059ms :: artifacts dl 89447ms
+	:: modules in use:
+	com.amazonaws#aws-java-sdk-core;1.12.500 from central in [default]
+	com.amazonaws#aws-java-sdk-kms;1.12.500 from central in [default]
+	com.amazonaws#aws-java-sdk-s3;1.12.500 from central in [default]
+	com.amazonaws#jmespath-java;1.12.500 from central in [default]
+	com.fasterxml.jackson.datatype#jackson-datatype-jdk8;2.14.3 from central in [default]
+	com.fasterxml.jackson.datatype#jackson-datatype-jsr310;2.14.3 from central in [default]
+	com.github.universal-automata#liblevenshtein;3.0.0 from central in [default]
+	com.github.virtuald#curvesapi;1.08 from central in [default]
+	com.google.android#annotations;4.1.1.4 from central in [default]
+	com.google.api#api-common;2.6.2 from central in [default]
+	com.google.api#gax;2.23.2 from central in [default]
+	com.google.api#gax-grpc;2.23.2 from central in [default]
+	com.google.api#gax-httpjson;0.108.2 from central in [default]
+	com.google.api-client#google-api-client;2.2.0 from central in [default]
+	com.google.api.grpc#gapic-google-cloud-storage-v2;2.20.1-alpha from central in [default]
+	com.google.api.grpc#grpc-google-cloud-storage-v2;2.20.1-alpha from central in [default]
+	com.google.api.grpc#proto-google-cloud-storage-v2;2.20.1-alpha from central in [default]
+	com.google.api.grpc#proto-google-common-protos;2.14.2 from central in [default]
+	com.google.api.grpc#proto-google-iam-v1;1.9.2 from central in [default]
+	com.google.apis#google-api-services-storage;v1-rev20220705-2.0.0 from central in [default]
+	com.google.auth#google-auth-library-credentials;1.16.0 from central in [default]
+	com.google.auth#google-auth-library-oauth2-http;1.16.0 from central in [default]
+	com.google.auto.value#auto-value;1.10.1 from central in [default]
+	com.google.auto.value#auto-value-annotations;1.10.1 from central in [default]
+	com.google.cloud#google-cloud-core;2.12.0 from central in [default]
+	com.google.cloud#google-cloud-core-grpc;2.12.0 from central in [default]
+	com.google.cloud#google-cloud-core-http;2.12.0 from central in [default]
+	com.google.cloud#google-cloud-storage;2.20.1 from central in [default]
+	com.google.code.findbugs#jsr305;3.0.2 from central in [default]
+	com.google.code.gson#gson;2.10.1 from central in [default]
+	com.google.errorprone#error_prone_annotations;2.18.0 from central in [default]
+	com.google.guava#failureaccess;1.0.1 from central in [default]
+	com.google.guava#guava;31.1-jre from central in [default]
+	com.google.guava#listenablefuture;9999.0-empty-to-avoid-conflict-with-guava from central in [default]
+	com.google.http-client#google-http-client;1.43.0 from central in [default]
+	com.google.http-client#google-http-client-apache-v2;1.43.0 from central in [default]
+	com.google.http-client#google-http-client-appengine;1.43.0 from central in [default]
+	com.google.http-client#google-http-client-gson;1.43.0 from central in [default]
+	com.google.http-client#google-http-client-jackson2;1.43.0 from central in [default]
+	com.google.j2objc#j2objc-annotations;1.3 from central in [default]
+	com.google.oauth-client#google-oauth-client;1.34.1 from central in [default]
+	com.google.re2j#re2j;1.6 from central in [default]
+	com.ibm.icu#icu4j;59.1 from central in [default]
+	com.johnsnowlabs.nlp#jsl-llamacpp-cpu;2.0.4 from central in [default]
+	com.johnsnowlabs.nlp#jsl-openvino-cpu_2.12;0.2.0 from central in [default]
+	com.johnsnowlabs.nlp#spark-nlp_2.13;7.0.0 from central in [default]
+	com.johnsnowlabs.nlp#tensorflow-cpu_2.13;0.4.4 from central in [default]
+	com.microsoft.onnxruntime#onnxruntime;1.23.0 from central in [default]
+	com.navigamez#greex;1.0 from central in [default]
+	com.openhtmltopdf#openhtmltopdf-core;1.0.0 from central in [default]
+	com.openhtmltopdf#openhtmltopdf-jsoup-dom-converter;1.0.0 from central in [default]
+	com.openhtmltopdf#openhtmltopdf-pdfbox;1.0.0 from central in [default]
+	com.openhtmltopdf#openhtmltopdf-rtl-support;1.0.0 from central in [default]
+	com.thoughtworks.paranamer#paranamer;2.8 from central in [default]
+	com.typesafe#config;1.4.2 from central in [default]
+	com.typesafe#ssl-config-core_2.13;0.6.1 from central in [default]
+	com.typesafe.akka#akka-actor_2.13;2.6.20 from central in [default]
+	com.typesafe.akka#akka-protobuf-v3_2.13;2.6.20 from central in [default]
+	com.typesafe.akka#akka-stream_2.13;2.6.20 from central in [default]
+	com.typesafe.play#cachecontrol_2.13;2.3.0 from central in [default]
+	com.typesafe.play#play-ahc-ws-standalone_2.13;2.2.0 from central in [default]
+	com.typesafe.play#play-functional_2.13;2.10.0 from central in [default]
+	com.typesafe.play#play-json_2.13;2.10.0 from central in [default]
+	com.typesafe.play#play-ws-standalone-json_2.13;2.2.0 from central in [default]
+	com.typesafe.play#play-ws-standalone_2.13;2.2.0 from central in [default]
+	com.typesafe.play#shaded-asynchttpclient;2.2.0 from central in [default]
+	com.typesafe.play#shaded-oauth;2.2.0 from central in [default]
+	com.typesafe.scala-logging#scala-logging_2.13;3.9.5 from central in [default]
+	com.vladsch.flexmark#flexmark;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-all;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-abbreviation;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-admonition;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-anchorlink;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-aside;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-attributes;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-autolink;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-definition;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-emoji;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-enumerated-reference;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-escaped-character;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-footnotes;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-gfm-issues;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-gfm-strikethrough;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-gfm-tasklist;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-gfm-users;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-gitlab;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-ins;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-jekyll-front-matter;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-jekyll-tag;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-macros;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-media-tags;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-superscript;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-tables;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-toc;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-typographic;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-wikilink;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-xwiki-macros;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-yaml-front-matter;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-ext-youtube-embedded;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-html2md-converter;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-jira-converter;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-pdf-converter;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-profile-pegdown;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-util;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-util-ast;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-util-builder;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-util-collection;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-util-data;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-util-dependency;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-util-format;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-util-html;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-util-misc;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-util-options;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-util-sequence;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-util-visitor;0.61.34 from central in [default]
+	com.vladsch.flexmark#flexmark-youtrack-converter;0.61.34 from central in [default]
+	com.zaxxer#SparseBitSet;1.3 from central in [default]
+	commons-codec#commons-codec;1.18.0 from central in [default]
+	commons-io#commons-io;2.18.0 from central in [default]
+	commons-logging#commons-logging;1.1.3 from central in [default]
+	de.rototor.pdfbox#graphics2d;0.24 from central in [default]
+	dk.brics.automaton#automaton;1.11-8 from central in [default]
+	io.cequence#pinecone-scala-client_2.13;1.3.2 from central in [default]
+	io.cequence#pinecone-scala-core_2.13;1.3.2 from central in [default]
+	io.cequence#ws-client-core_2.13;0.7.1 from central in [default]
+	io.cequence#ws-client-play_2.13;0.7.1 from central in [default]
+	io.grpc#grpc-alts;1.53.0 from central in [default]
+	io.grpc#grpc-api;1.53.0 from central in [default]
+	io.grpc#grpc-auth;1.53.0 from central in [default]
+	io.grpc#grpc-context;1.53.0 from central in [default]
+	io.grpc#grpc-core;1.53.0 from central in [default]
+	io.grpc#grpc-googleapis;1.53.0 from central in [default]
+	io.grpc#grpc-grpclb;1.53.0 from central in [default]
+	io.grpc#grpc-netty-shaded;1.53.0 from central in [default]
+	io.grpc#grpc-protobuf;1.53.0 from central in [default]
+	io.grpc#grpc-protobuf-lite;1.53.0 from central in [default]
+	io.grpc#grpc-services;1.53.0 from central in [default]
+	io.grpc#grpc-stub;1.53.0 from central in [default]
+	io.grpc#grpc-xds;1.53.0 from central in [default]
+	io.opencensus#opencensus-api;0.31.1 from central in [default]
+	io.opencensus#opencensus-contrib-http-util;0.31.1 from central in [default]
+	io.opencensus#opencensus-proto;0.2.0 from central in [default]
+	io.perfmark#perfmark-api;0.26.0 from central in [default]
+	it.unimi.dsi#fastutil;7.0.12 from central in [default]
+	jakarta.activation#jakarta.activation-api;2.1.3 from central in [default]
+	jakarta.mail#jakarta.mail-api;2.1.3 from central in [default]
+	javax.annotation#javax.annotation-api;1.3.2 from central in [default]
+	javax.inject#javax.inject;1 from central in [default]
+	joda-time#joda-time;2.8.1 from central in [default]
+	org.apache.commons#commons-collections4;4.4 from central in [default]
+	org.apache.commons#commons-compress;1.27.1 from central in [default]
+	org.apache.commons#commons-lang3;3.16.0 from central in [default]
+	org.apache.commons#commons-math3;3.6.1 from central in [default]
+	org.apache.httpcomponents#httpclient;4.5.13 from central in [default]
+	org.apache.httpcomponents#httpcore;4.4.13 from central in [default]
+	org.apache.pdfbox#fontbox;2.0.28 from central in [default]
+	org.apache.pdfbox#pdfbox;2.0.28 from central in [default]
+	org.apache.pdfbox#xmpbox;2.0.16 from central in [default]
+	org.apache.poi#poi;5.4.1 from central in [default]
+	org.apache.poi#poi-ooxml;5.4.1 from central in [default]
+	org.apache.poi#poi-ooxml-full;5.4.1 from central in [default]
+	org.apache.poi#poi-ooxml-lite;5.4.1 from central in [default]
+	org.apache.poi#poi-scratchpad;5.4.1 from central in [default]
+	org.apache.xmlbeans#xmlbeans;5.3.0 from central in [default]
+	org.ccil.cowan.tagsoup#tagsoup;1.2.1 from central in [default]
+	org.checkerframework#checker-qual;3.31.0 from central in [default]
+	org.codehaus.mojo#animal-sniffer-annotations;1.22 from central in [default]
+	org.conscrypt#conscrypt-openjdk-uber;2.5.2 from central in [default]
+	org.eclipse.angus#angus-activation;2.0.2 from central in [default]
+	org.eclipse.angus#angus-mail;2.0.3 from central in [default]
+	org.jetbrains#annotations;24.1.0 from central in [default]
+	org.json4s#json4s-ast_2.13;4.0.7 from central in [default]
+	org.json4s#json4s-core_2.13;4.0.7 from central in [default]
+	org.json4s#json4s-native-core_2.13;4.0.7 from central in [default]
+	org.json4s#json4s-native_2.13;4.0.7 from central in [default]
+	org.json4s#json4s-scalap_2.13;4.0.7 from central in [default]
+	org.jsoup#jsoup;1.18.2 from central in [default]
+	org.nibor.autolink#autolink;0.6.0 from central in [default]
+	org.reactivestreams#reactive-streams;1.0.4 from central in [default]
+	org.rocksdb#rocksdbjni;6.29.5 from central in [default]
+	org.scala-lang#scala-reflect;2.13.12 from central in [default]
+	org.scala-lang.modules#scala-java8-compat_2.13;1.0.0 from central in [default]
+	org.scala-lang.modules#scala-parallel-collections_2.13;1.2.0 from central in [default]
+	org.scala-lang.modules#scala-parser-combinators_2.13;1.1.2 from central in [default]
+	org.scalactic#scalactic_2.13;3.2.18 from central in [default]
+	org.slf4j#slf4j-api;2.0.7 from central in [default]
+	org.threeten#threetenbp;1.6.5 from central in [default]
+	software.amazon.ion#ion-java;1.0.2 from central in [default]
+	:: evicted modules:
+	commons-codec#commons-codec;1.15 by [commons-codec#commons-codec;1.18.0] in [default]
+	commons-logging#commons-logging;1.2 by [commons-logging#commons-logging;1.1.3] in [default]
+	commons-codec#commons-codec;1.11 by [commons-codec#commons-codec;1.15] in [default]
+	commons-codec#commons-codec;1.17.1 by [commons-codec#commons-codec;1.18.0] in [default]
+	commons-io#commons-io;2.16.1 by [commons-io#commons-io;2.18.0] in [default]
+	org.jetbrains#annotations;15.0 by [org.jetbrains#annotations;24.1.0] in [default]
+	org.jsoup#jsoup;1.11.3 by [org.jsoup#jsoup;1.18.2] in [default]
+	org.apache.pdfbox#pdfbox;2.0.16 by [org.apache.pdfbox#pdfbox;2.0.28] in [default]
+	org.reactivestreams#reactive-streams;1.0.3 by [org.reactivestreams#reactive-streams;1.0.4] in [default]
+	com.typesafe#ssl-config-core_2.13;0.4.3 by [com.typesafe#ssl-config-core_2.13;0.6.1] in [default]
+	com.typesafe#config;1.4.0 by [com.typesafe#config;1.4.2] in [default]
+	org.scala-lang#scala-reflect;2.13.8 by [org.scala-lang#scala-reflect;2.13.12] in [default]
+	org.slf4j#slf4j-api;1.7.36 by [org.slf4j#slf4j-api;2.0.7] in [default]
+	org.slf4j#slf4j-api;2.0.9 by [org.slf4j#slf4j-api;2.0.7] in [default]
+	org.scala-lang#scala-reflect;2.13.10 by [org.scala-lang#scala-reflect;2.13.12] in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |  203  |  192  |  192  |   15  ||  188  |  187  |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-4a11ef39-5747-4379-9e30-1d390264d8da
+	confs: [default]
+	187 artifacts copied, 1 already retrieved (663309kB/500ms)
+26/11/05 18:47:26 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+lemma_antbnc download started this may take some time.
+Approximate size to download 907.6 KB
+[ | ][ / ]lemma_antbnc download started this may take some time.
+Approximate size to download 907.6 KB
+[ — ][ \ ][ | ][ / ]Download done! Loading the resource.
+[ — ][OK!]
+stopwords_en download started this may take some time.
+Approximate size to download 2.9 KB
+[ | ]stopwords_en download started this may take some time.
+Approximate size to download 2.9 KB
+[ / ]Download done! Loading the resource.
+[OK!]26/11/05 18:53:09 ERROR Instrumentation: org.apache.spark.SparkException: Job 9 cancelled because SparkContext was shut down
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$cleanUpAfterSchedulerStop$1(DAGScheduler.scala:1301)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$cleanUpAfterSchedulerStop$1$adapted(DAGScheduler.scala:1299)
+	at scala.collection.mutable.HashSet$Node.foreach(HashSet.scala:450)
+	at scala.collection.mutable.HashSet.foreach(HashSet.scala:376)
+	at org.apache.spark.scheduler.DAGScheduler.cleanUpAfterSchedulerStop(DAGScheduler.scala:1299)
+	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onStop(DAGScheduler.scala:3234)
+	at org.apache.spark.util.EventLoop.stop(EventLoop.scala:85)
+	at org.apache.spark.scheduler.DAGScheduler.$anonfun$stop$3(DAGScheduler.scala:3120)
+	at org.apache.spark.util.Utils$.tryLogNonFatalError(Utils.scala:1300)
+	at org.apache.spark.scheduler.DAGScheduler.stop(DAGScheduler.scala:3120)
+	at org.apache.spark.SparkContext.$anonfun$stop$12(SparkContext.scala:2346)
+	at org.apache.spark.util.Utils$.tryLogNonFatalError(Utils.scala:1300)
+	at org.apache.spark.SparkContext.stop(SparkContext.scala:2346)
+	at org.apache.spark.SparkContext.stop(SparkContext.scala:2297)
+	at org.apache.spark.SparkContext.$anonfun$new$36(SparkContext.scala:704)
+	at org.apache.spark.util.SparkShutdownHook.run(ShutdownHookManager.scala:231)
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$2(ShutdownHookManager.scala:205)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.apache.spark.util.Utils$.logUncaughtExceptions(Utils.scala:1937)
+	at org.apache.spark.util.SparkShutdownHookManager.$anonfun$runAll$1(ShutdownHookManager.scala:205)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at scala.util.Try$.apply(Try.scala:217)
+	at org.apache.spark.util.SparkShutdownHookManager.runAll(ShutdownHookManager.scala:205)
+	at org.apache.spark.util.SparkShutdownHookManager$$anon$2.run(ShutdownHookManager.scala:184)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+	at org.apache.spark.scheduler.DAGScheduler.runJob(DAGScheduler.scala:1009)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2484)
+	at org.apache.spark.SparkContext.runJob(SparkContext.scala:2579)
+	at org.apache.spark.rdd.RDD.$anonfun$fold$1(RDD.scala:1211)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:151)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:112)
+	at org.apache.spark.rdd.RDD.withScope(RDD.scala:417)
+	at org.apache.spark.rdd.RDD.fold(RDD.scala:1205)
+	at org.apache.spark.rdd.RDD.$anonfun$treeAggregate$2(RDD.scala:1297)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:151)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:112)
+	at org.apache.spark.rdd.RDD.withScope(RDD.scala:417)
+	at org.apache.spark.rdd.RDD.treeAggregate(RDD.scala:1264)
+	at org.apache.spark.rdd.RDD.$anonfun$treeAggregate$1(RDD.scala:1250)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:151)
+	at org.apache.spark.rdd.RDDOperationScope$.withScope(RDDOperationScope.scala:112)
+	at org.apache.spark.rdd.RDD.withScope(RDD.scala:417)
+	at org.apache.spark.rdd.RDD.treeAggregate(RDD.scala:1250)
+	at org.apache.spark.ml.optim.loss.RDDLossFunction.calculate(RDDLossFunction.scala:61)
+	at org.apache.spark.ml.optim.loss.RDDLossFunction.calculate(RDDLossFunction.scala:47)
+	at breeze.optimize.CachedDiffFunction.calculate(CachedDiffFunction.scala:24)
+	at breeze.optimize.FirstOrderMinimizer.calculateObjective(FirstOrderMinimizer.scala:53)
+	at breeze.optimize.FirstOrderMinimizer.initialState(FirstOrderMinimizer.scala:47)
+	at breeze.optimize.FirstOrderMinimizer.iterations(FirstOrderMinimizer.scala:99)
+	at org.apache.spark.ml.classification.LogisticRegression.trainImpl(LogisticRegression.scala:1015)
+	at org.apache.spark.ml.classification.LogisticRegression.$anonfun$train$1(LogisticRegression.scala:644)
+	at org.apache.spark.ml.util.Instrumentation$.$anonfun$instrumented$1(Instrumentation.scala:226)
+	at scala.util.Try$.apply(Try.scala:217)
+	at org.apache.spark.ml.util.Instrumentation$.instrumented(Instrumentation.scala:226)
+	at org.apache.spark.ml.classification.LogisticRegression.train(LogisticRegression.scala:506)
+	at org.apache.spark.ml.classification.LogisticRegression.train(LogisticRegression.scala:296)
+	at org.apache.spark.ml.Predictor.fit(Predictor.scala:115)
+	at org.apache.spark.ml.Predictor.fit(Predictor.scala:79)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+	at py4j.Gateway.invoke(Gateway.java:282)
+	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+	at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)
+	at py4j.ClientServerConnection.run(ClientServerConnection.java:108)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+

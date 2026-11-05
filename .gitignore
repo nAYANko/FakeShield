@@ -1,0 +1,10 @@
+data/raw/
+data/processed/
+streaming/
+models/
+__pycache__/
+*.pyc
+.venv/
+spark-warehouse/
+metastore_db/
+derby.log
